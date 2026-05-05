@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - ECO POINTS | Your Eco Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-leaf"></i> ECO <span>POINTS</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="challenges.html">Challenges</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="dashboard.html" class="btn btn-primary"><i class="fas fa-user"></i> Dashboard</a>
+        <a href="index.html" class="btn btn-outline">Logout</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="dashboard-page">
+    <div class="container">
+      <div class="dashboard-header">
+        <h1>Welcome back, Eco Warrior!</h1>
+        <p>Your environmental impact at a glance</p>
+      </div>
+
+      <!-- ECO Points Hero Card -->
+      <div class="dashboard-points-hero">
+        <div class="points-glow"></div>
+        <div class="points-content">
+          <div class="points-label">Your ECO Points</div>
+          <div class="points-value" data-counter="2450">0</div>
+          <p>Available to redeem at partner stores</p>
+          <a href="rewards.html" class="btn btn-white">Redeem Rewards <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <!-- Progress Bars - Eco Challenges -->
+        <div class="dashboard-card dashboard-challenges">
+          <h3><i class="fas fa-trophy"></i> Challenge Progress</h3>
+          <div class="challenge-progress-item">
+            <div class="progress-header">
+              <span>No Plastic Week</span>
+              <span>85%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="challenge-progress-item">
+            <div class="progress-header">
+              <span>Plant a Tree</span>
+              <span>100%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 100%"></div>
+            </div>
+          </div>
+          <div class="challenge-progress-item">
+            <div class="progress-header">
+              <span>Clean Your Area</span>
+              <span>40%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 40%"></div>
+            </div>
+          </div>
+          <a href="challenges.html" class="btn btn-outline btn-sm">View All</a>
+        </div>
+
+        <!-- Achievement Badges -->
+        <div class="dashboard-card dashboard-badges">
+          <h3><i class="fas fa-medal"></i> Achievements</h3>
+          <div class="badges-grid">
+            <div class="achievement-badge earned">
+              <i class="fas fa-leaf"></i>
+              <span>First Steps</span>
+            </div>
+            <div class="achievement-badge earned">
+              <i class="fas fa-tree"></i>
+              <span>Tree Planter</span>
+            </div>
+            <div class="achievement-badge earned">
+              <i class="fas fa-recycle"></i>
+              <span>Recycler</span>
+            </div>
+            <div class="achievement-badge locked">
+              <i class="fas fa-trophy"></i>
+              <span>Eco Champion</span>
+            </div>
+            <div class="achievement-badge locked">
+              <i class="fas fa-crown"></i>
+              <span>Legend</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="dashboard-card dashboard-activity">
+          <h3><i class="fas fa-history"></i> Recent Activity</h3>
+          <div class="activity-list">
+            <div class="activity-item">
+              <div class="activity-icon recycle"><i class="fas fa-recycle"></i></div>
+              <div>
+                <strong>Recycled plastic</strong>
+                <span>+75 pts • Today</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon bag"><i class="fas fa-shopping-bag"></i></div>
+              <div>
+                <strong>Used reusable bag</strong>
+                <span>+25 pts • Yesterday</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon tree"><i class="fas fa-tree"></i></div>
+              <div>
+                <strong>Planted a tree</strong>
+                <span>+200 pts • 2 days ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leaderboard Preview -->
+        <div class="dashboard-card dashboard-leaderboard">
+          <h3><i class="fas fa-medal"></i> Your Rank</h3>
+          <div class="rank-display">
+            <span class="rank-number">3</span>
+            <span>of 25,000 users</span>
+          </div>
+          <div class="leaderboard-mini">
+            <div class="leaderboard-mini-item">
+              <span class="pos">1</span>
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&q=80" alt="">
+              <span>Sara - 3,210</span>
+            </div>
+            <div class="leaderboard-mini-item">
+              <span class="pos">2</span>
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&q=80" alt="">
+              <span>Omar - 2,890</span>
+            </div>
+            <div class="leaderboard-mini-item you">
+              <span class="pos">3</span>
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&q=80" alt="">
+              <span>You - 2,450</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rewards Store Preview -->
+      <div class="dashboard-rewards">
+        <h2>Reward Store</h2>
+        <p>Redeem your points at partner stores</p>
+        <div class="rewards-preview">
+          <div class="reward-preview-card">
+            <i class="fas fa-store"></i>
+            <h4>Eco Mart</h4>
+            <p>500 pts • 10% off</p>
+          </div>
+          <div class="reward-preview-card">
+            <i class="fas fa-coffee"></i>
+            <h4>Green Cafe</h4>
+            <p>200 pts • Free drink</p>
+          </div>
+          <div class="reward-preview-card">
+            <i class="fas fa-seedling"></i>
+            <h4>Plant Nursery</h4>
+            <p>300 pts • Free sapling</p>
+          </div>
+          <div class="reward-preview-card">
+            <i class="fas fa-bicycle"></i>
+            <h4>Bike Share</h4>
+            <p>100 pts • 1hr ride</p>
+          </div>
+        </div>
+        <a href="rewards.html" class="btn btn-primary">Browse All Rewards <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><i class="fas fa-leaf"></i> ECO POINTS</a>
+        <p>AI-powered environmental platform. Amman, Jordan.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="rewards.html">Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 ECO POINTS. Amman, Jordan.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

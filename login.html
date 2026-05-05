@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - ECO POINTS | Access Your Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-leaf"></i> ECO <span>POINTS</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="challenges.html">Challenges</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="login.html#signup" class="btn btn-primary">Sign Up</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="auth-container" id="signup">
+    <div class="auth-box">
+      <h1>Welcome to ECO POINTS</h1>
+      <p class="auth-subtitle">Log in to track your impact, or create an account to start earning rewards.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Authentication tabs">
+        <button type="button" class="active" role="tab" aria-selected="true">Log In</button>
+        <button type="button" role="tab" aria-selected="false">Sign Up</button>
+      </div>
+
+      <form class="auth-form auth-form-fields active" action="#" method="post">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Log In <i class="fas fa-arrow-right"></i></button>
+      </form>
+
+      <form class="auth-form auth-form-fields" action="#" method="post">
+        <div class="form-group">
+          <label for="signup-name">Full Name</label>
+          <input id="signup-name" name="name" type="text" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="signup-email">Email Address</label>
+          <input id="signup-email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" placeholder="Create a password" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Create Account <i class="fas fa-user-plus"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><i class="fas fa-leaf"></i> ECO POINTS</a>
+        <p>AI-powered environmental platform. Amman, Jordan.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="rewards.html">Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 ECO POINTS. Amman, Jordan.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
